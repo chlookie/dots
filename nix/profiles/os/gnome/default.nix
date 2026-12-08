@@ -192,7 +192,7 @@ in
     ./extensions/justPerfection.nix
     ./extensions/removableDriveMenu.nix
     ./extensions/appindicator.nix
-    ./extensions/bluetoothQuickConnect.nix
+    ./extensions/bluetoothBatteryMeter.nix
 
     # My extensions
     ./extensions/ddterm.nix
@@ -203,7 +203,7 @@ in
     ./extensions/systemMonitor.nix
     ./extensions/mediaControls.nix
     ./extensions/burnMyWindows.nix
-    ./extensions/touchpadGestureCustomization.nix
+    ./extensions/touchpadGestureCustomization.nix # not working?
   ];
 
   config = {
@@ -259,7 +259,7 @@ in
     };
 
     # Kinda random fix for the weird stuff with my second monitor? Is supposed to leave some time for mutter to recognize all screens before initializing gnome
-    # TODO: still not working? But also still needed
+    # TODO: still not working? But also still needed??
     systemd.services.display-manager.preStart = ''
       sleep 4
     '';

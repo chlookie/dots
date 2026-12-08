@@ -664,5 +664,14 @@
     {
         "key": "ctrl+shift+alt+o",
         "command": "workbench.action.gotoLine"
+    },
+    {
+        "key": "shift+enter",
+        "command": "-markdown-preview-enhanced.runCodeChunk",
+        "when": "editorLangId =~ /^(markdown|quarto|prompt|instructions|chatagent|skill)$/"
+    },
+    {
+        "key": "alt+s",
+        "command": "lean4.input.findSymbol"
     }
 ]

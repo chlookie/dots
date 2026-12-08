@@ -18,7 +18,8 @@
 		"editor.defaultFormatter": "foxundermoon.shell-format"
 	},
 	"[toml]": {
-		"editor.defaultFormatter": "tamasfe.even-better-toml"
+		"editor.defaultFormatter": "tamasfe.even-better-toml",
+		"editor.formatOnSave": false
 	},
 	"[typst-code]": {
 		"editor.wordSeparators": "`~!@#$%^&*()=+[{]}\\|;:'\",.<>/?",
@@ -978,7 +979,6 @@
 	"lldb.launch.terminal": "console",
 	"lldb.suppressUpdateNotifications": true,
 	"markdown.preview.scrollEditorWithPreview": false,
-	"markdown.preview.scrollPreviewWithEditor": false,
 	"material-icon-theme.activeIconPack": "",
 	"material-icon-theme.folders.color": "#90a4ae",
 	"material-icon-theme.folders.theme": "specific",
@@ -1259,7 +1259,8 @@
 		"editor.formatOnSave",
 		"breadcrumbs.enabled",
 		"workbench.productIconTheme",
-		"workbench.iconTheme"
+		"workbench.iconTheme",
+		"markdown.preview.fontSize"
 	],
 	"workbench.startupEditor": "newUntitledFile",
 	"github.copilot.chat.editor.temporalContext.enabled": true,
@@ -1305,4 +1306,14 @@
 	},
 	"diffEditor.renderSideBySide": false,
 	"redhat.telemetry.enabled": false,
+	"diffEditor.useInlineViewWhenSpaceIsLimited": false,
+	"markdown-preview-enhanced.previewTheme": "vue.css",
+	"path-autocomplete.triggerOutsideStrings": true,
+	"lean4.input.languages": [
+		"lean4",
+		"lean",
+		"markdown"
+	],
+	"markdown.preview.fontSize": 18,
+	"lean4.input.eagerReplacementEnabled": false,
 }

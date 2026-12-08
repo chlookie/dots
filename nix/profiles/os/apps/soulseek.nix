@@ -6,7 +6,7 @@
 {
   environment.systemPackages = [
     pkgs.nicotine-plus # A client for the Soulseek peer-to-peer file sharing network.
-    pkgs.unstable.sockseek # New name for slskd-batchdl, a utility, downloader and alternative client for soulseek
+    # pkgs.unstable.sockseek # New name for slskd-batchdl, a utility, downloader and alternative client for soulseek
   ];
 
   networking.firewall = {

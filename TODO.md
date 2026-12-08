@@ -16,6 +16,7 @@
 ## Major projects
 - separate home-manager from nixos?
 	- maybe take inspo from https://github.com/totoroot/dotfiles
+	- and have work computer part
 
 - ~~put nixos on strobery~~
 	- I abandon this forsaken rasppie :angy:
@@ -36,12 +37,13 @@
 ### VPS with NixOS
 - syncthing
 
-- run `calorieBot` on there
-	
+- ~~run `calorieBot` on there~~
+
 - auto-build CV pipeline for fun
 
 - personal website
 	- transfer all the old tumblr stuff
+	- inspire from https://www.twal.org/software/
 
 - SMOO server?
 
@@ -57,7 +59,7 @@
 
 - make a nix build cache?
 	- and add a command to pre-build all of the hosts
-	- make sure I can pre-build on my desktop and it will cache it all on the vps? :thinking:
+	- make sure I can pre-build on my desktop and it will cache it all on the vps? 🤔
 	- might not be necessary, can just remote build using --target-host: [https://nixos.wiki/wiki/Nixos-rebuild](https://nixos.wiki/wiki/Nixos-rebuild)
 
 
