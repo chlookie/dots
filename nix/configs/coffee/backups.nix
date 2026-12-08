@@ -147,36 +147,16 @@
           randomDelay = "15m";
         };
 
-        "band" = {
-          path = "/stuff/band";
+        "other" = {
+          path = "/stuff/other";
 
-          label = "Band";
-          tags = [ "band" ];
-
-          timer = "daily";
-          randomDelay = "1h";
-        };
-
-        "voice" = {
-          path = "/stuff/voice";
-
-          label = "Voice";
-          tags = [ "voice" ];
-
-          timer = "daily";
-          randomDelay = "1h";
-        };
-
-        "projects" = {
-          path = "/stuff/projects";
-
-          label = "Projects";
-          tags = [ "projects" ];
+          label = "Other";
+          tags = [ "other" ];
 
           glob = devGlob;
 
-          timer = "hourly";
-          randomDelay = "15m";
+          timer = "daily";
+          randomDelay = "1h";
         };
       };
 
